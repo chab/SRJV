@@ -1,6 +1,11 @@
 # SRJV
 
+> **Modified fork of [PythonBlue/SRJV](https://github.com/PythonBlue/SRJV)** (modified December 2026 for JD-990 hardware compatibility).
+> Released under the **GNU General Public License v3.0** — see [LICENSE](LICENSE) for details.
+
 Build custom **Roland SR-JV80** expansion ROM images compatible with both **JV-1080** and **JD-990** hardware (for use with the [Sector101 SR-JV ROMulator](https://www.sector101.co.uk/sr-jv-romulator.html)).
+
+This fork has been test on JV-1080 and JD-990 hardware. Not on other JV series (JV-80, 880, 2080, etc.)
 
 ---
 
